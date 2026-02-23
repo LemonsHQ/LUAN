@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Random Hash Gen/1.0.0": {
+        "runtime": {
+          "Random Hash Gen.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Random Hash Gen/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
